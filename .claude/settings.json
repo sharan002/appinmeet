@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"d:\\\\Etherservices\\\\classroom-video-meetings\" -Force)",
+      "Bash(Select-Object Name, FullName)",
+      "Bash(grep -E \"\\\\.\\(env|yaml|yml|docker|dockerfile\\)$|Makefile|docker-compose\")"
+    ]
+  }
+}

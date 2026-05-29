@@ -1,0 +1,6 @@
+{
+  "name": "Classroom Video Meetings",
+  "description": "A Google Meet style classroom app with WebRTC video, multi-user screen sharing, chat, and high-fidelity vocal recording.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
